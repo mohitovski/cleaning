@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CleanPro — Превращаем беспорядок в чистоту</title>
+<meta name="description" content="CleanPro — профессиональная уборка квартир, домов и офисов. Возвращаем вашему пространству идеальный вид.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="toast"></div>
+
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1l2.1-2.1M17 7l2.1-2.1"/></svg>
+      CleanPro
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="works.html">Наши работы</a>
+    </nav>
+    <div class="nav-right">
+      <span class="nav-phone">+7 (998) 123-45-67</span>
+      <button class="btn btn-primary js-open-order">Заказать уборку</button>
+      <button class="burger" id="burger" aria-label="Меню">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-panel">
+    <button class="close-btn" id="mobileClose">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <a href="index.html">Главная</a>
+    <a href="services.html">Услуги</a>
+    <a href="works.html">Наши работы</a>
+    <span class="nav-phone" style="margin-top:16px;">+7 (998) 123-45-67</span>
+    <button class="btn btn-primary js-open-order">Заказать уборку</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Профессиональный клининг</p>
+        <h1 style="margin-top:16px;">Превращаем беспорядок в чистоту</h1>
+        <p class="hero-sub">Профессиональная уборка квартир, домов и офисов. Возвращаем вашему пространству идеальный вид — быстро, аккуратно и с гарантией.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary js-open-order">Заказать уборку</button>
+          <a href="services.html#calculator" class="btn btn-outline">Рассчитать стоимость</a>
+        </div>
+        <div class="trust-row">
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m4 12 5 5L20 6"/></svg>Выезд в день заказа</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m4 12 5 5L20 6"/></svg>Проверенные специалисты</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m4 12 5 5L20 6"/></svg>Гарантия качества</div>
+        </div>
+      </div>
+      <div>
+        <div class="ba" id="heroBa">
+          <img class="before-img" src="img/livingroom1-before.jpg" alt="Гостиная до уборки">
+          <img class="after-img" src="img/livingroom1-after.jpg" alt="Гостиная после уборки">
+          <span class="ba-tag before-tag">До</span>
+          <span class="ba-tag after-tag">После</span>
+          <div class="ba-handle"><div class="grip">↔</div></div>
+          <input type="range" class="ba-range" min="0" max="100" value="50">
+        </div>
+        <p class="ba-caption">Потяните за ползунок — <b>реальный результат</b> одной из наших уборок</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Почему выбирают нас</p>
+      <h2>Чистота, на которую можно положиться</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-4 4-6 7-6 10a6 6 0 0 0 12 0c0-3-2-6-6-10Z"/></svg>
+        <h3>Эко-средства</h3>
+        <p>Безопасно для детей, животных и аллергиков — только сертифицированная гипоаллергенная химия.</p>
+      </div>
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2"/></svg>
+        <h3>Приходим вовремя</h3>
+        <p>Опоздали хоть на минуту — уборка со скидкой 10%. Ваше время так же ценно, как и наше.</p>
+      </div>
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="m4 12 5 5L20 6"/></svg>
+        <h3>Гарантия качества</h3>
+        <p>Что-то не устроило? Переделаем полностью бесплатно, без лишних вопросов.</p>
+      </div>
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6M9 16h6M9 8h6M5 4h14v16H5V4Z"/></svg>
+        <h3>Чек-лист уборки</h3>
+        <p>Вы точно знаете, что мы сделаем — подробный список работ до и после визита.</p>
+      </div>
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 6v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V6l-8-3Z"/></svg>
+        <h3>Страховка имущества</h3>
+        <p>Ответственность каждой команды застрахована на сумму до 1 000 000 ₽.</p>
+      </div>
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M4.5 9a8 8 0 0 1 14-3M19.5 15a8 8 0 0 1-14 3"/></svg>
+        <h3>Бесплатный повторный выезд</h3>
+        <p>Если результат не устроил — приедем ещё раз без доплаты.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section style="background:var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Что мы делаем</p>
+      <h2>Наши услуги</h2>
+      <p>От поддерживающей уборки до полного восстановления порядка после ремонта.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card reveal">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v4M12 17v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg></div>
+        <h3>Поддерживающая уборка</h3>
+        <p>Регулярная уборка квартир, домов и офисов для поддержания порядка.</p>
+        <div class="svc-meta"><span>от</span><b>3 200 ₽</b></div>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2 14 9 21 12 14 15 12 22 10 15 3 12 10 9 12 2Z"/></svg></div>
+        <h3>Генеральная уборка</h3>
+        <p>Глубокая уборка всех поверхностей, включая труднодоступные места.</p>
+        <div class="svc-meta"><span>от</span><b>6 500 ₽</b></div>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="m14 6 4 4M5 19l6.5-6.5M9.5 8.5 15 3l3.5 3.5-5.5 5.5-3.5-3.5Z"/></svg></div>
+        <h3>После ремонта</h3>
+        <p>Удаление строительной пыли, следов краски и клея, мытьё окон.</p>
+        <div class="svc-meta"><span>от</span><b>11 900 ₽</b></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:34px;">
+      <a href="services.html" class="btn btn-outline">Все услуги и цены</a>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO PREVIEW -->
+<section id="portfolio-preview">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Наши работы</p>
+      <h2>Реальные результаты — до и после</h2>
+      <p>Потяните за ползунок на любом фото, чтобы увидеть разницу своими глазами.</p>
+    </div>
+    <div class="works-grid">
+      <div class="reveal">
+        <div class="ba">
+          <img class="before-img" src="img/kitchen-before.jpg" alt="Кухня до уборки">
+          <img class="after-img" src="img/kitchen-after.jpg" alt="Кухня после уборки">
+          <span class="ba-tag before-tag">До</span>
+          <span class="ba-tag after-tag">После</span>
+          <div class="ba-handle"><div class="grip">↔</div></div>
+          <input type="range" class="ba-range" min="0" max="100" value="50">
+        </div>
+        <p class="ba-caption">Уборка после ремонта — <b>кухня</b></p>
+      </div>
+      <div class="reveal">
+        <div class="ba">
+          <img class="before-img" src="img/bathroom-before.jpg" alt="Ванная до уборки">
+          <img class="after-img" src="img/bathroom-after.jpg" alt="Ванная после уборки">
+          <span class="ba-tag before-tag">До</span>
+          <span class="ba-tag after-tag">После</span>
+          <div class="ba-handle"><div class="grip">↔</div></div>
+          <input type="range" class="ba-range" min="0" max="100" value="50">
+        </div>
+        <p class="ba-caption">Генеральная уборка — <b>санузел</b></p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:34px;">
+      <a href="works.html" class="btn btn-outline">Смотреть все работы</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="why-grid" style="grid-template-columns:repeat(4,1fr);">
+      <div class="reveal" style="text-align:center;border:1px solid var(--line);border-radius:var(--radius);padding:30px 12px;background:var(--card);">
+        <b style="font-family:'Fraunces',serif;display:block;font-size:30px;" data-countup="4900" data-suffix="+">0</b>
+        <span style="font-size:13px;color:var(--ink-soft);">уборок с 2019 года</span>
+      </div>
+      <div class="reveal" style="text-align:center;border:1px solid var(--line);border-radius:var(--radius);padding:30px 12px;background:var(--card);">
+        <b style="font-family:'Fraunces',serif;display:block;font-size:30px;" data-countup="5" data-decimals="1">0.0</b>
+        <span style="font-size:13px;color:var(--ink-soft);">средний рейтинг</span>
+      </div>
+      <div class="reveal" style="text-align:center;border:1px solid var(--line);border-radius:var(--radius);padding:30px 12px;background:var(--card);">
+        <b style="font-family:'Fraunces',serif;display:block;font-size:30px;" data-countup="312">0</b>
+        <span style="font-size:13px;color:var(--ink-soft);">отзывов клиентов</span>
+      </div>
+      <div class="reveal" style="text-align:center;border:1px solid var(--line);border-radius:var(--radius);padding:30px 12px;background:var(--card);">
+        <b style="font-family:'Fraunces',serif;display:block;font-size:30px;" data-countup="6" data-suffix=" лет">0</b>
+        <span style="font-size:13px;color:var(--ink-soft);">на рынке Москвы</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h2>Не откладывайте чистоту на завтра</h2>
+      <button class="btn btn-primary js-open-order">Заказать сейчас</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px;">CleanPro</div>
+        <p>Профессиональная уборка, которая возвращает вашему пространству идеальный вид.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (998) 123-45-67</li>
+          <li>hello@cleanpro.ru</li>
+          <li>Москва, Пресненская наб., 12</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="works.html">Наши работы</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Режим работы</h4>
+        <ul><li>Ежедневно<br>с 8:00 до 22:00</li></ul>
+        <div class="socials" style="margin-top:8px;">
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="Telegram">✈</a>
+          <a href="#" aria-label="WhatsApp">☎</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 CleanPro — Чистота, на которую можно положиться</span>
+      <span>Дизайн и разработка · портфолио-проект</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ORDER MODAL -->
+<div class="modal-bg" id="orderModal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h3>Заказать уборку</h3>
+    <p class="hint">Оставьте заявку — перезвоним в течение 15 минут и подтвердим время.</p>
+    <form id="orderForm">
+      <div class="field"><label>Имя</label><input type="text" required placeholder="Как к вам обращаться"></div>
+      <div class="field"><label>Телефон</label><input type="tel" required placeholder="+7 (___) ___-__-__"></div>
+      <div class="field"><label>Адрес</label><input type="text" required placeholder="Улица, дом, квартира"></div>
+      <div class="field field-row">
+        <div><label>Дата</label><input type="date" required></div>
+        <div><label>Время</label><input type="time" required></div>
+      </div>
+      <div class="field"><label>Комментарий (необязательно)</label><textarea placeholder="Особые пожелания к уборке"></textarea></div>
+      <button type="submit" class="btn btn-primary">Отправить заявку</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

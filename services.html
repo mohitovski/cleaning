@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Услуги — CleanPro</title>
+<meta name="description" content="Полный каталог услуг CleanPro: уборка квартир, домов и офисов. Цены, сроки и калькулятор стоимости.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="toast"></div>
+
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1l2.1-2.1M17 7l2.1-2.1"/></svg>
+      CleanPro
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="works.html">Наши работы</a>
+    </nav>
+    <div class="nav-right">
+      <span class="nav-phone">+7 (998) 123-45-67</span>
+      <button class="btn btn-primary js-open-order">Заказать уборку</button>
+      <button class="burger" id="burger" aria-label="Меню">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-panel">
+    <button class="close-btn" id="mobileClose">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <a href="index.html">Главная</a>
+    <a href="services.html">Услуги</a>
+    <a href="works.html">Наши работы</a>
+    <span class="nav-phone" style="margin-top:16px;">+7 (998) 123-45-67</span>
+    <button class="btn btn-primary js-open-order">Заказать уборку</button>
+  </div>
+</div>
+
+<section style="padding-top:150px;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Полный каталог</p>
+      <h2>Услуги CleanPro</h2>
+      <p>Выберите тип объекта и вид уборки — подробное описание, сроки и стоимость по каждой услуге.</p>
+    </div>
+
+    <div class="tabs reveal">
+      <button class="tab-btn active" data-cat="all">Все</button>
+      <button class="tab-btn" data-cat="apartment">Квартиры</button>
+      <button class="tab-btn" data-cat="house">Дома</button>
+      <button class="tab-btn" data-cat="office">Офисы</button>
+    </div>
+
+    <div class="svc-grid">
+      <!-- Квартиры -->
+      <div class="svc-card reveal" data-cat="apartment">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v4M12 17v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg><span class="svc-cat">Квартиры</span></div>
+        <h3>Поддерживающая уборка</h3>
+        <p>Регулярная уборка для поддержания порядка: полы, пыль, кухня, санузел.</p>
+        <div class="svc-meta"><span>⏱ 1.5–2.5 часа</span><b>от 3 200 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="apartment">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2 14 9 21 12 14 15 12 22 10 15 3 12 10 9 12 2Z"/></svg><span class="svc-cat">Квартиры</span></div>
+        <h3>Генеральная уборка</h3>
+        <p>Глубокая уборка всех поверхностей, включая труднодоступные места.</p>
+        <div class="svc-meta"><span>⏱ 3–5 часов</span><b>от 6 500 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="apartment">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="m14 6 4 4M5 19l6.5-6.5M9.5 8.5 15 3l3.5 3.5-5.5 5.5-3.5-3.5Z"/></svg><span class="svc-cat">Квартиры</span></div>
+        <h3>Уборка после ремонта</h3>
+        <p>Удаление строительной пыли, следов краски и клея, мытьё окон.</p>
+        <div class="svc-meta"><span>⏱ 5–8 часов</span><b>от 11 900 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="apartment">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-4 4-6 7-6 10a6 6 0 0 0 12 0c0-3-2-6-6-10Z"/></svg><span class="svc-cat">Квартиры</span></div>
+        <h3>Эко-уборка</h3>
+        <p>Только гипоаллергенные средства — безопасно для детей и питомцев.</p>
+        <div class="svc-meta"><span>⏱ 2–4 часа</span><b>от 4 800 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <!-- Дома -->
+      <div class="svc-card reveal" data-cat="house" style="display:none;">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v4M12 17v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg><span class="svc-cat">Дома</span></div>
+        <h3>Поддерживающая уборка</h3>
+        <p>Уборка жилых помещений дома с учётом нескольких этажей.</p>
+        <div class="svc-meta"><span>⏱ 2.5–4 часа</span><b>от 4 900 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="house" style="display:none;">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2 14 9 21 12 14 15 12 22 10 15 3 12 10 9 12 2Z"/></svg><span class="svc-cat">Дома</span></div>
+        <h3>Генеральная уборка</h3>
+        <p>Полная уборка дома: от подвала до мансарды, включая террасу.</p>
+        <div class="svc-meta"><span>⏱ 5–8 часов</span><b>от 9 800 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="house" style="display:none;">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="m14 6 4 4M5 19l6.5-6.5M9.5 8.5 15 3l3.5 3.5-5.5 5.5-3.5-3.5Z"/></svg><span class="svc-cat">Дома</span></div>
+        <h3>Уборка после ремонта</h3>
+        <p>Комплексная уборка после строительных и отделочных работ.</p>
+        <div class="svc-meta"><span>⏱ 8–12 часов</span><b>от 16 500 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="house" style="display:none;">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-4 4-6 7-6 10a6 6 0 0 0 12 0c0-3-2-6-6-10Z"/></svg><span class="svc-cat">Дома</span></div>
+        <h3>Эко-уборка</h3>
+        <p>Безопасная уборка для домов с детьми и животными.</p>
+        <div class="svc-meta"><span>⏱ 3–6 часов</span><b>от 7 200 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <!-- Офисы -->
+      <div class="svc-card reveal" data-cat="office" style="display:none;">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v4M12 17v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg><span class="svc-cat">Офисы</span></div>
+        <h3>Ежедневная уборка</h3>
+        <p>Поддержание чистоты офиса на регулярной основе, по графику.</p>
+        <div class="svc-meta"><span>⏱ 1–2 часа</span><b>от 2 900 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="office" style="display:none;">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2 14 9 21 12 14 15 12 22 10 15 3 12 10 9 12 2Z"/></svg><span class="svc-cat">Офисы</span></div>
+        <h3>Генеральная уборка</h3>
+        <p>Глубокая уборка офисных помещений вне рабочего времени.</p>
+        <div class="svc-meta"><span>⏱ 4–6 часов</span><b>от 8 500 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+      <div class="svc-card reveal" data-cat="office" style="display:none;">
+        <div class="svc-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="m14 6 4 4M5 19l6.5-6.5M9.5 8.5 15 3l3.5 3.5-5.5 5.5-3.5-3.5Z"/></svg><span class="svc-cat">Офисы</span></div>
+        <h3>Уборка после ремонта</h3>
+        <p>Подготовка офиса к открытию после ремонта или переезда.</p>
+        <div class="svc-meta"><span>⏱ 6–10 часов</span><b>от 14 200 ₽</b></div>
+        <button class="btn btn-outline js-open-order">Заказать</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calculator">
+  <div class="wrap">
+    <div class="calc-box reveal">
+      <p class="eyebrow">Ключевая фишка</p>
+      <h2>Рассчитайте стоимость за 30 секунд</h2>
+      <p style="margin-top:12px;color:#B9B4A7;font-size:15.5px;max-width:520px;">Три шага — и вы увидите точную цену, без звонков менеджеру и скрытых доплат.</p>
+      <div class="calc-grid">
+        <div>
+          <div class="calc-step">
+            <div class="step-label"><b>Шаг 1</b> · Тип объекта</div>
+            <div class="opt-row" id="objType">
+              <button class="opt-btn active" data-mult="1">Квартира</button>
+              <button class="opt-btn" data-mult="1.15">Дом</button>
+              <button class="opt-btn" data-mult="0.9">Офис</button>
+            </div>
+          </div>
+          <div class="calc-step">
+            <div class="step-label"><b>Шаг 2</b> · Площадь помещения</div>
+            <input type="range" id="areaRange" min="20" max="200" value="60">
+            <div class="range-value"><span>20 м²</span><b id="areaVal">60 м²</b><span>200 м²</span></div>
+          </div>
+          <div class="calc-step" style="margin-bottom:0;">
+            <div class="step-label"><b>Шаг 3</b> · Тип уборки</div>
+            <div class="opt-row" id="cleanType">
+              <button class="opt-btn active" data-rate="70">Поддерживающая</button>
+              <button class="opt-btn" data-rate="120">Генеральная</button>
+              <button class="opt-btn" data-rate="160">После ремонта</button>
+              <button class="opt-btn" data-rate="140">Эко-уборка</button>
+            </div>
+          </div>
+        </div>
+        <div class="calc-visual">
+          <div class="price-num" id="priceNum">4 000 <span>₽</span></div>
+          <div class="price-breakdown">
+            <div class="pb-row"><span>Уборка</span><span id="pbClean">3 500 ₽</span></div>
+            <div class="pb-row"><span>Выезд специалиста</span><span id="pbVisit">500 ₽</span></div>
+            <div class="pb-row total"><span>Итого</span><span id="pbTotal">4 000 ₽</span></div>
+          </div>
+          <button class="btn btn-sage js-open-order">Заказать сейчас</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px;">CleanPro</div>
+        <p>Профессиональная уборка, которая возвращает вашему пространству идеальный вид.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (998) 123-45-67</li>
+          <li>hello@cleanpro.ru</li>
+          <li>Москва, Пресненская наб., 12</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="works.html">Наши работы</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Режим работы</h4>
+        <ul><li>Ежедневно<br>с 8:00 до 22:00</li></ul>
+        <div class="socials" style="margin-top:8px;">
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="Telegram">✈</a>
+          <a href="#" aria-label="WhatsApp">☎</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 CleanPro — Чистота, на которую можно положиться</span>
+      <span>Дизайн и разработка · портфолио-проект</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ORDER MODAL -->
+<div class="modal-bg" id="orderModal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h3>Заказать уборку</h3>
+    <p class="hint">Оставьте заявку — перезвоним в течение 15 минут и подтвердим время.</p>
+    <form id="orderForm">
+      <div class="field"><label>Имя</label><input type="text" required placeholder="Как к вам обращаться"></div>
+      <div class="field"><label>Телефон</label><input type="tel" required placeholder="+7 (___) ___-__-__"></div>
+      <div class="field"><label>Адрес</label><input type="text" required placeholder="Улица, дом, квартира"></div>
+      <div class="field field-row">
+        <div><label>Дата</label><input type="date" required></div>
+        <div><label>Время</label><input type="time" required></div>
+      </div>
+      <div class="field"><label>Комментарий (необязательно)</label><textarea placeholder="Особые пожелания к уборке"></textarea></div>
+      <button type="submit" class="btn btn-primary">Отправить заявку</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
